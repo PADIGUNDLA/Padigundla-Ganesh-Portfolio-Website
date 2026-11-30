@@ -50,9 +50,7 @@ The form currently opens the user's email application. Add `profile.email` in `s
 
 ## GitHub Pages
 
-The Vite base path is `/Padigundla-Ganesh-Portfolio-Website/`. After pushing to `main`, `.github/workflows/deploy.yml` runs checks and deploys `dist` to Pages.
-
-In GitHub repository settings, set Pages source to **GitHub Actions**.
+The Vite base path is `/Padigundla-Ganesh-Portfolio-Website/`. After pushing to `main`, `.github/workflows/deploy.yml` runs checks, enables Pages if needed, and deploys `dist`.
 
 ## Deployment
 
