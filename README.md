@@ -16,7 +16,7 @@ A responsive DevOps and cloud engineering portfolio built with React, TypeScript
 
 ## Local development
 
-Requirements: Node.js 20 or later and npm.
+Requirements: Node.js 24.15 or later and npm. jsdom in the test stack requires Node 22.22.2 or Node 24.15+.
 
 ```powershell
 npm install
