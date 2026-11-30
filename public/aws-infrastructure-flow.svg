@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc">
+  <title id="title">AWS infrastructure workflow</title>
+  <desc id="desc">Terraform creates a VPC with load balancing, auto scaling, monitoring, and identity controls</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151a2b"/><stop offset="1" stop-color="#0d1220"/></linearGradient>
+  </defs>
+  <rect width="760" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="70" y="35" width="620" height="230" rx="16" fill="#0f1624" stroke="#31405c"/>
+  <text x="380" y="65" fill="#dbe6ff" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" text-anchor="middle">AWS VPC ARCHITECTURE</text>
+  <g font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="98" y="105" width="92" height="82" rx="12" fill="#111827" stroke="#5b8cff"/>
+    <text x="144" y="140" fill="#dbe6ff">TRAFFIC</text><text x="144" y="165" fill="#91adff">Internet</text>
+    <rect x="228" y="105" width="112" height="82" rx="12" fill="#111827" stroke="#5b8cff"/>
+    <text x="284" y="140" fill="#dbe6ff">LOAD</text><text x="284" y="165" fill="#91adff">ALB</text>
+    <rect x="378" y="88" width="180" height="116" rx="12" fill="#111827" stroke="#8b5cf6"/>
+    <text x="468" y="116" fill="#dbe6ff">AUTO SCALING GROUP</text>
+    <rect x="398" y="132" width="64" height="50" rx="8" fill="#151d2d" stroke="#5b8cff"/><text x="430" y="162" fill="#91adff">EC2</text>
+    <rect x="474" y="132" width="64" height="50" rx="8" fill="#151d2d" stroke="#5b8cff"/><text x="506" y="162" fill="#91adff">EC2</text>
+    <rect x="598" y="105" width="64" height="82" rx="12" fill="#111827" stroke="#38d696"/>
+    <text x="630" y="140" fill="#dbe6ff">OPS</text><text x="630" y="160" fill="#38d696">CloudWatch</text><text x="630" y="177" fill="#38d696">SNS</text>
+  </g>
+  <g fill="none" stroke="#5b8cff" stroke-width="2"><path d="M190 146h38M340 146h38M558 146h40"/></g>
+  <circle cx="190" cy="146" r="4" fill="#5b8cff"/><circle cx="340" cy="146" r="4" fill="#5b8cff"/><circle cx="558" cy="146" r="4" fill="#8b5cf6"/><circle cx="598" cy="146" r="4" fill="#38d696"/>
+  <text x="380" y="246" fill="#7d899f" font-family="Segoe UI, sans-serif" font-size="12" text-anchor="middle">IAM + Security Groups + private/public subnets + Terraform configuration</text>
+</svg>

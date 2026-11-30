@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="title desc">
+  <title id="title">Cloud-native platform workflow</title>
+  <desc id="desc">Source repository to CI pipeline to container registry to Kubernetes and observability</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151a2b"/><stop offset="1" stop-color="#0d1220"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5b8cff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  </defs>
+  <rect width="760" height="300" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#31405c" stroke-width="2"><path d="M130 150h75M260 150h75M390 150h75M520 150h75"/></g>
+  <g fill="#7fa8ff" font-family="Segoe UI, sans-serif" font-size="13" text-anchor="middle" font-weight="700">
+    <rect x="48" y="105" width="82" height="90" rx="14" fill="#111827" stroke="#5b8cff"/>
+    <text x="89" y="142" fill="#dbe6ff">SOURCE</text><text x="89" y="166" fill="#91adff">GitHub</text><text x="89" y="184" fill="#7d899f">Commits</text>
+    <rect x="205" y="105" width="82" height="90" rx="14" fill="#111827" stroke="#5b8cff"/>
+    <text x="246" y="142" fill="#dbe6ff">BUILD</text><text x="246" y="166" fill="#91adff">Jenkins</text><text x="246" y="184" fill="#7d899f">CI pipeline</text>
+    <rect x="362" y="105" width="82" height="90" rx="14" fill="#111827" stroke="#8b5cf6"/>
+    <text x="403" y="142" fill="#dbe6ff">PACKAGE</text><text x="403" y="166" fill="#b69cff">Docker</text><text x="403" y="184" fill="#7d899f">Image</text>
+    <rect x="519" y="105" width="82" height="90" rx="14" fill="#111827" stroke="#8b5cf6"/>
+    <text x="560" y="142" fill="#dbe6ff">DEPLOY</text><text x="560" y="166" fill="#b69cff">Kubernetes</text><text x="560" y="184" fill="#7d899f">Helm</text>
+  </g>
+  <rect x="638" y="58" width="74" height="184" rx="14" fill="#111827" stroke="#38d696"/>
+  <g font-family="Segoe UI, sans-serif" font-size="12" text-anchor="middle" font-weight="700">
+    <text x="675" y="82" fill="#dbe6ff">OBSERVE</text>
+    <text x="675" y="120" fill="#38d696">Prometheus</text><text x="675" y="158" fill="#38d696">Grafana</text><text x="675" y="196" fill="#38d696">ELK</text><text x="675" y="226" fill="#38d696">Telemetry</text>
+  </g>
+  <path d="M595 150h43" stroke="#38d696" stroke-width="2"/>
+  <circle cx="130" cy="150" r="4" fill="url(#accent)"/><circle cx="260" cy="150" r="4" fill="url(#accent)"/><circle cx="390" cy="150" r="4" fill="url(#accent)"/><circle cx="520" cy="150" r="4" fill="url(#accent)"/><circle cx="595" cy="150" r="4" fill="#38d696"/>
+  <text x="380" y="268" fill="#7d899f" font-family="Segoe UI, sans-serif" font-size="12" text-anchor="middle">Source control → Continuous integration → Container delivery → Runtime orchestration → Observability</text>
+</svg>
