@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
-import { Route, Routes } from "react-router-dom";
+import { Link, Route, Routes } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   ArrowDown,
@@ -594,12 +594,9 @@ function NotFound() {
     <main className="not-found">
       <p>404</p>
       <h1>Page not found</h1>
-      <a
-        className="button primary"
-        href="/Padigundla-Ganesh-Portfolio-Website/"
-      >
+      <Link className="button primary" to="/">
         Return home
-      </a>
+      </Link>
     </main>
   );
 }

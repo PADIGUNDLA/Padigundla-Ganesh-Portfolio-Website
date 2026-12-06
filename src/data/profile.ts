@@ -34,7 +34,7 @@ export const profile: Profile = {
   github: "https://github.com/PADIGUNDLA",
   linkedin: "",
   email: "",
-  resumeUrl: "/Padigundla-Ganesh-Portfolio-Website/Ganesh-DevOps-Resume.docx",
+  resumeUrl: `${import.meta.env.BASE_URL}Ganesh-DevOps-Resume.docx`,
 };
 
 export const skillGroups: SkillGroup[] = [
@@ -161,7 +161,7 @@ export const projects: Project[] = [
       "Tracing a deployment from source commit to running service",
       "Connecting observability to platform operations",
     ],
-    image: "/Padigundla-Ganesh-Portfolio-Website/cloud-platform-flow.svg",
+    image: `${import.meta.env.BASE_URL}cloud-platform-flow.svg`,
   },
   {
     title: "Production-Ready AWS Infrastructure Platform",
@@ -210,7 +210,7 @@ export const projects: Project[] = [
       "Using Terraform validation and plan output before deployment",
       "Clearly distinguishing validation from live cloud deployment",
     ],
-    image: "/Padigundla-Ganesh-Portfolio-Website/aws-infrastructure-flow.svg",
+    image: `${import.meta.env.BASE_URL}aws-infrastructure-flow.svg`,
   },
 ];
 
